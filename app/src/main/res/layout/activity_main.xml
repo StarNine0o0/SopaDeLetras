@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="#F3F3F3">
+
+    <!-- Título -->
+    <TextView
+        android:id="@+id/txtTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Palabras a encontrar:"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="12dp"
+        android:textColor="#000000" />
+    <TextView
+        android:id="@+id/txtPalabra1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="esto es solo provicional"
+        android:textSize="20sp"
+        android:layout_marginBottom="12dp"
+        android:textColor="#000000" />
+    <TextView
+        android:id="@+id/txtPalabra2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="aqui ira la palabra que salga aleatoremente"
+        android:textSize="20sp"
+        android:layout_marginBottom="12dp"
+        android:textColor="#000000" />
+
+    <TextView
+        android:id="@+id/txtPalabra5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="xxxxxxxxxx"
+        android:textColor="#000000"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/txtPalabra3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="xxxxxxxxxx"
+        android:textSize="20sp"
+        android:layout_marginBottom="12dp"
+        android:textColor="#000000" />
+    <TextView
+        android:id="@+id/txtPalabra4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="xxxxxxxxxx"
+        android:textSize="20sp"
+        android:layout_marginBottom="12dp"
+        android:textColor="#000000" />
+
+    <!-- Tablero 10x10 -->
+    <GridLayout
+        android:id="@+id/gridLetras"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:columnCount="10"
+        android:rowCount="10"
+        android:alignmentMode="alignMargins"
+        android:useDefaultMargins="true"
+        android:background="#FFFFFF"
+        android:padding="4dp">
+    </GridLayout>
+
+    <LinearLayout
+        android:id="@+id/contenedorPalabras"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="12dp">
+    </LinearLayout>
+
+</LinearLayout>
